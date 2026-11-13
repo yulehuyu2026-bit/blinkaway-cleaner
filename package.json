@@ -1,0 +1,25 @@
+{
+  "name": "tydi-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/build.mjs && node --test tests/*.test.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --outDir dist"
+  },
+  "dependencies": {
+    "@vue/server-renderer": "^3.5.24",
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.2",
+    "vite": "^7.2.2"
+  }
+}
