@@ -14,21 +14,24 @@ export function dressLegal(source, { site, page, description }) {
   const extraCss = `
     body { margin: 0; }
     .legal-header, .legal-footer {
-      max-width: 750px;
+      max-width: 820px;
       margin: 0 auto;
-      padding: 16px 10px;
-      font-family: Gordita, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      padding: 16px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px 18px;
+      text-align: left;
     }
-    .legal-header { border-bottom: 1px solid #eee; }
+    .legal-header { border-bottom: 1px solid var(--line, #eee); }
     .legal-header a.brand {
       font-size: 15px;
-      font-weight: bold;
-      color: #222;
+      font-weight: 700;
+      color: var(--text, #222);
       text-decoration: none;
     }
     .legal-header nav {
@@ -37,17 +40,26 @@ export function dressLegal(source, { site, page, description }) {
       gap: 14px;
     }
     .legal-header nav a, .legal-footer a {
-      color: #1a73e8;
+      color: var(--accent, #1a73e8);
       text-decoration: none;
     }
+    .legal-header nav a:hover, .legal-footer a:hover {
+      text-decoration: underline;
+    }
     .legal-header nav a[aria-current="page"] {
-      color: #222;
+      color: var(--text, #222);
       font-weight: 600;
     }
     .legal-footer {
-      border-top: 1px solid #eee;
-      color: #666;
-      font-size: 12px;
+      border-top: 1px solid var(--line, #eee);
+      color: var(--muted, #666);
+      font-size: 13px;
+      margin-top: 0;
+    }
+    .wrap { padding-bottom: 36px; }
+    @media (max-width: 640px) {
+      .legal-header, .legal-footer { padding: 14px 12px; }
+      .wrap { padding-bottom: 28px; }
     }
 `;
   const header = `
@@ -70,19 +82,31 @@ export function dressLegal(source, { site, page, description }) {
 
   let html = source;
   html = mustReplace(html, '<html lang="en">', `<html lang="en" data-site="${site.id}" data-page="${page}">`, 'the html tag');
-  html = mustReplace(
-    html,
-    '</title>',
-    `</title>\n  <meta name="description" content="${escape(description)}">\n  <link rel="canonical" href="https://${site.domain}${canonicalPath}">`,
-    'the title',
-  );
+  const metaDescription = `<meta name="description" content="${escape(description)}">`;
+  const canonicalTag = `<link rel="canonical" href="https://${site.domain}${canonicalPath}">`;
+  if (/<meta name="description" content="[^"]*">/.test(html)) {
+    html = html.replace(/<meta name="description" content="[^"]*">/, metaDescription);
+    html = mustReplace(html, '</title>', `</title>\n  ${canonicalTag}`, 'the title');
+  } else {
+    html = mustReplace(html, '</title>', `</title>\n  ${metaDescription}\n  ${canonicalTag}`, 'the title');
+  }
   html = mustReplace(html, '</style>', `${extraCss}  </style>`, 'the style block');
-  html = mustReplace(html, '<body>', `<body>${header}`, 'the body tag');
-  html = mustReplace(html, '</body>', footer, 'the closing body tag');
+  html = html.replace(/\s*<footer>[\s\S]*?<\/footer>\s*/g, '\n');
+  const hasMain = /<main[\s>]/.test(html);
+  html = mustReplace(html, '<body>', hasMain ? `<body>${header}` : `<body>${header}\n  <main>`, 'the body tag');
+  html = mustReplace(html, '</body>', hasMain ? footer : `\n  </main>${footer}`, 'the closing body tag');
   html = html.replaceAll('href="privacy.html"', 'href="/privacy/"');
   html = html.replaceAll('href="privacy-en.html"', 'href="/privacy/"');
+  html = html.replaceAll('href="privacy-policy.html"', 'href="/privacy/"');
   html = html.replaceAll('href="termsOfService.html"', 'href="/termsOfService.html"');
-  if (html.includes('href="privacy.html"') || html.includes('href="privacy-en.html"') || html.includes('href="termsOfService.html"')) {
+  html = html.replaceAll('href="terms-of-service.html"', 'href="/termsOfService.html"');
+  if (
+    html.includes('href="privacy.html"')
+    || html.includes('href="privacy-en.html"')
+    || html.includes('href="privacy-policy.html"')
+    || html.includes('href="termsOfService.html"')
+    || html.includes('href="terms-of-service.html"')
+  ) {
     throw new Error('BlinkAway Cleaner legal HTML still has a relative document link');
   }
   if (!html.includes(`href="mailto:${site.email}"`)) {

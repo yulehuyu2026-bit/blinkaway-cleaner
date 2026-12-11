@@ -1,75 +1,243 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>BlinkAway Cleaner Privacy Policy</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
-  <style type="text/css">
-    body {
-      font-size: 12px;
-      color: #222;
-      background: #fff;
-    }
-
-    .content {
-      max-width: 750px;
-      margin: 0 auto;
-      padding: 16px 10px 40px;
-      font-family: Gordita, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .content h1 {
-      font-size: 16px;
-      font-weight: bold;
-      margin: 0 0 14px;
-    }
-
-    .content h2 {
-      font-size: 13px;
-      font-weight: bold;
-      margin: 18px 0 8px;
-    }
-
-    .content p {
-      margin: 0 0 10px;
-      line-height: 1.6;
-    }
-
-    .content a {
-      color: #1a73e8;
-      word-break: break-all;
-    }
-
-    .content .meta {
-      color: #666;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlinkAway Cleaner Privacy Policy</title>
+<meta name="description" content="BlinkAway Cleaner privacy policy: all photo and video analysis happens on your iPhone. No account, no server, no tracking.">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1c2030;
+    --muted: #5d6478;
+    --line: #e4e7f0;
+    --accent: #5b66e8;
+    --accent-soft: #eef0ff;
+    --warn: #8a5a00;
+    --warn-bg: #fff7e6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+  header.hero {
+    background: linear-gradient(135deg, #4d58d8 0%, #6f63e8 55%, #8a6be8 100%);
+    color: #fff;
+    border-radius: 24px;
+    padding: 34px 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 14px 40px rgba(70, 76, 180, .18);
+  }
+  header.hero .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .82; }
+  header.hero h1 { margin: 8px 0 10px; font-size: 34px; line-height: 1.2; letter-spacing: -.02em; }
+  header.hero p { margin: 0; font-size: 15px; opacity: .92; max-width: 620px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 20px; }
+  nav.toc {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 16px 20px; margin: 0 0 22px;
+  }
+  nav.toc strong { display: block; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+  nav.toc li { margin: 4px 0; font-size: 14px; break-inside: avoid; }
+  nav.toc a { color: var(--accent); text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  section.card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 24px 26px; margin: 0 0 16px;
+  }
+  section.card h2 { font-size: 20px; line-height: 1.35; margin: 0 0 12px; letter-spacing: -.01em; }
+  section.card h3 { font-size: 16px; margin: 18px 0 6px; }
+  section.card p { margin: 0 0 12px; }
+  section.card ul, section.card ol { margin: 0 0 12px; padding-left: 22px; }
+  section.card li { margin: 6px 0; }
+  .summary { background: var(--accent-soft); border-color: #dfe3ff; }
+  .summary h2 { color: #3f49b8; }
+  .note {
+    background: var(--warn-bg); border: 1px solid #f0dfb8; color: var(--warn);
+    border-radius: 12px; padding: 12px 14px; font-size: 14px; margin: 12px 0;
+  }
+  .pill { display: inline-block; background: #e8f8f1; color: #157a58; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .92em; background: #f1f2f8; border: 1px solid var(--line);
+    border-radius: 6px; padding: 1px 5px;
+  }
+  footer { color: var(--muted); font-size: 13px; margin-top: 24px; text-align: center; }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 640px) {
+    .wrap { padding: 16px 12px 44px; }
+    header.hero { border-radius: 18px; padding: 26px 20px; }
+    header.hero h1 { font-size: 27px; }
+    nav.toc ol { columns: 1; }
+    section.card { padding: 20px 18px; border-radius: 14px; }
+  }
+</style>
 </head>
 <body>
-  <main class="content">
-    <h1>BlinkAway Cleaner Privacy Policy</h1>
-    <p>Welcome to BlinkAway Cleaner. We know how important privacy is, so this policy explains how information is handled when you use the app. Please read it before you start.</p>
+<div class="wrap">
 
-    <h2>1. We do not collect personal information</h2>
-    <p>BlinkAway Cleaner does not collect personal information. That includes your name, contact details, and government identification numbers. Every feature runs on your device. The app reads photos and videos only after you grant access, and only to find duplicates and similar items. You do not need to create an account. We want photo cleanup to stay private, and that means we do not collect personal information at all.</p>
+<header class="hero">
+  <div class="kicker">BlinkAway Cleaner · Privacy Policy</div>
+  <h1>Your photos stay on your iPhone.</h1>
+  <p>BlinkAway Cleaner does all of its work on your device. We do not collect, upload, or share your photos, videos, face data, or usage data. There is no account and no server.</p>
+</header>
 
-    <h2>2. Use and sharing of data</h2>
-    <p>Because BlinkAway Cleaner does not collect personal information, there is nothing to use for other purposes or to share with third parties. The app does not make network requests. It has no ads, analytics, crash reporting, or other tracking, and it has no server. Photo fingerprints, duplicate groups, cleanup history, and your preferences stay in the app’s local storage on this device. They never leave it.</p>
+<p class="meta">Last updated: December 11, 2026 · Version 1.0 · Applies to BlinkAway Cleaner for iPhone (iOS 17.6 or later)</p>
 
-    <h2>3. Cookies and similar technologies</h2>
-    <p>BlinkAway Cleaner does not use cookies or similar technologies to collect personal information. It is a native app with no network component, and it does not store data that identifies you as a person.</p>
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#who">Who we are</a></li>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#access">What BlinkAway Cleaner accesses</a></li>
+    <li><a href="#face">Face landmarks and closed-eye detection</a></li>
+    <li><a href="#storage">What is stored on your device</a></li>
+    <li><a href="#icloud">iCloud Photos</a></li>
+    <li><a href="#deletion">Deletion and Recently Deleted</a></li>
+    <li><a href="#sharing">Sharing and rating</a></li>
+    <li><a href="#collection">No collection, no tracking, no third-party SDKs</a></li>
+    <li><a href="#children">Children</a></li>
+    <li><a href="#choices">Your choices and rights</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ol>
+</nav>
 
-    <h2>4. Data security</h2>
-    <p>Even though BlinkAway Cleaner does not collect personal information, we still protect the app against leakage, tampering, or damage of the non-personal data it keeps locally. All analysis happens on your device. When you delete duplicates, the app uses the system deletion interface. Removed items go to the system Recently Deleted album and remain there for 30 days, so you can restore them at any time. We also review and maintain the app regularly so the service stays stable and secure.</p>
+<section class="card summary" id="summary">
+  <h2>Summary</h2>
+  <ul>
+    <li><strong>On device only.</strong> Photo and video analysis — including duplicate detection, similarity scoring, video keyframes, closed-eye detection, and screenshot grouping — runs on your iPhone.</li>
+    <li><strong>No account, no server.</strong> BlinkAway Cleaner does not require a login and does not operate a backend that receives your media.</li>
+    <li><strong>No collection.</strong> We do not collect photos, videos, face data, identifiers, usage data, diagnostics, or advertising data.</li>
+    <li><strong>No tracking, ads, analytics, or crash-reporting SDKs.</strong></li>
+    <li><strong>You confirm every deletion.</strong> BlinkAway Cleaner only uses the iOS system deletion API; items move to Photos &gt; Recently Deleted for 30 days.</li>
+    <li><strong>Delete the app, delete the local data.</strong> Fingerprints, groups, decisions, history, and settings live in the app's sandbox and are removed when you uninstall BlinkAway Cleaner.</li>
+  </ul>
+</section>
 
-    <h2>5. Changes to this policy</h2>
-    <p>We may update this policy when the law changes or when the service changes. If we do, we will publish the new version in a noticeable place in the app. If you keep using BlinkAway Cleaner after an update, that means you accept the revised policy.</p>
-    <p class="meta">Last updated: November 10, 2026</p>
+<section class="card" id="who">
+  <h2>1. Who we are</h2>
+  <p>BlinkAway Cleaner is an iPhone app. In this policy, “we”, “us”, and “our” mean the publisher of BlinkAway Cleaner. This policy explains how the app handles information when you use it.</p>
+  <p>Contact: <a href="mailto:Winston34alia@icloud.com">Winston34alia@icloud.com</a></p>
+</section>
 
-    <h2>6. Contact us</h2>
-    <p>If you have a question, comment, or suggestion about this policy, email us at <a href="mailto:Winston34alia@icloud.com">Winston34alia@icloud.com</a>. We will do our best to answer.</p>
-    <p>Thank you for choosing BlinkAway Cleaner. We will keep building a photo cleaner that takes privacy seriously.</p>
-  </main>
+<section class="card" id="access">
+  <h2>2. What BlinkAway Cleaner accesses</h2>
+  <p>BlinkAway Cleaner asks for photo library access because the core feature is analyzing your library. With your permission, the app reads photos, videos, Live Photos, and associated metadata such as creation time, dimensions, duration, favorite/album/burst status, and file size hints. It uses this information to:</p>
+  <ul>
+    <li>compute perceptual fingerprints (pHash/dHash), color signatures, and quality metrics;</li>
+    <li>sample video keyframes for clip and similarity matching;</li>
+    <li>compare stills with video frames and covers;</li>
+    <li>detect faces whose both eyes are closed (see section 3);</li>
+    <li>identify screenshots using the system screenshot subtype;</li>
+    <li>show estimated reclaimable space and suggested keepers.</li>
+  </ul>
+  <p>All of this analysis happens on your device. BlinkAway Cleaner does not upload your library, does not send it to a cloud AI service, and does not use it for advertising.</p>
+  <div class="note">
+    <strong>Limited access is supported.</strong> If you grant limited photo access, BlinkAway Cleaner can only see and analyze the items you selected in the system picker. You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Photos &gt; BlinkAway Cleaner.
+  </div>
+</section>
+
+<section class="card" id="face">
+  <h2>3. Face landmarks and closed-eye detection</h2>
+  <p>BlinkAway Cleaner uses Apple's Vision framework to detect face landmarks on device. It measures the relative openness of the left and right eye to decide whether both eyes are closed. This is used only to build the “Closed Eyes” list and, for Live Photos, to find a better frame in the paired motion clip.</p>
+  <ul>
+    <li>BlinkAway Cleaner does <strong>not</strong> create face templates, faceprints, or biometric identifiers.</li>
+    <li>BlinkAway Cleaner does <strong>not</strong> identify who a person is.</li>
+    <li>BlinkAway Cleaner does <strong>not</strong> store face images or landmark coordinates.</li>
+    <li>BlinkAway Cleaner does <strong>not</strong> transmit face data to us or to anyone else.</li>
+    <li>For each analyzed photo, the app stores only a boolean flag (“eyes detected closed”) and the detector revision, so it does not need to re-run detection on every scan.</li>
+  </ul>
+  <p>This feature is not a medical, diagnostic, or identity-verification service. Detection can be wrong (for example, with side profiles, sunglasses, or one eye closed), which is why you review the result before deleting anything.</p>
+</section>
+
+<section class="card" id="storage">
+  <h2>4. What is stored on your device</h2>
+  <p>BlinkAway Cleaner stores the following in its own Application Support folder inside the app sandbox:</p>
+  <ul>
+    <li>media fingerprints (pHash, dHash, content digest, color signature, frame hashes);</li>
+    <li>grouping results, confidence levels, evidence, and suggested keepers;</li>
+    <li>your keep/remove decisions, ignored cross-media relationships, and cleanup history (up to 50 records);</li>
+    <li>closed-eye flags and the detector revision;</li>
+    <li>app settings such as thresholds and protection rules.</li>
+  </ul>
+  <p>This data is used only to restore your progress and avoid re-analyzing unchanged items. It never leaves your device. It is removed when you uninstall the app. Temporary files created while reading a video or Live Photo motion are deleted after use. Later scans reuse unchanged fingerprints and groups when your library has not changed, so the app does not re-analyze every photo every time.</p>
+</section>
+
+<section class="card" id="icloud">
+  <h2>5. iCloud Photos</h2>
+  <p>BlinkAway Cleaner itself does not make network requests and does not operate a server. However, if your photo library uses iCloud Photos, iOS may download an original photo or a Live Photo's motion clip from iCloud when the app asks for a full-resolution image or video frames. That transfer is handled by Apple's PhotoKit and iCloud under Apple's terms. BlinkAway Cleaner does not receive that data on a server and does not upload anything back to iCloud.</p>
+</section>
+
+<section class="card" id="deletion">
+  <h2>6. Deletion and Recently Deleted</h2>
+  <p>BlinkAway Cleaner never deletes automatically. When you confirm a cleanup, the app calls the iOS system deletion API (<code>PHAssetChangeRequest.deleteAssets</code>). iOS shows its own confirmation, and removed items move to <strong>Photos &gt; Recently Deleted</strong>, where they remain recoverable for 30 days. BlinkAway Cleaner cannot bypass this safety net and cannot permanently erase items from Recently Deleted.</p>
+  <p>One-tap Clean requires an in-app confirmation and then the system confirmation. Groups marked “Your Call” and protected items (favorites, album items, photos within the recent-photos window — 7 days by default, adjustable to 3/7/14/30 days or off in Settings, Live Photos, and the highest-resolution original in a group) are skipped. Closed-eye photos and screenshots that appear in their dedicated Overview cards are also excluded from one-tap Clean; you can remove them only from those cards.</p>
+  <p>When you save an open-eye still from a Live Photo, BlinkAway Cleaner adds a new photo to your library. The original Live Photo is not modified. You can delete either item later using the normal iOS flow.</p>
+</section>
+
+<section class="card" id="sharing">
+  <h2>7. Sharing and rating</h2>
+  <p>“Share with Friends” passes a fixed text message to the iOS share sheet. It does not include your photos, groups, or cleanup history. The app does not control which third-party app you choose in the share sheet; that app's own privacy policy applies.</p>
+  <p>“Rate BlinkAway Cleaner” opens Apple's system review prompt through StoreKit. BlinkAway Cleaner does not receive the content of your review or your Apple ID.</p>
+</section>
+
+<section class="card" id="collection">
+  <h2>8. No collection, no tracking, no third-party SDKs</h2>
+  <p>BlinkAway Cleaner has no ads, no analytics, no crash-reporting SDK, no attribution SDK, and no third-party tracking SDK. We do not collect device identifiers (such as IDFA or IDFV), usage data, diagnostics, location, contacts, or purchase data. We do not sell or share personal information.</p>
+  <p>The app's App Store privacy label is <span class="pill">Data Not Collected</span>. This is consistent with the fact that all processing is local and no data is transmitted to us.</p>
+</section>
+
+<section class="card" id="children">
+  <h2>9. Children</h2>
+  <p>BlinkAway Cleaner is a general-purpose photo utility and is not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children. Because the app does not collect data at all, there is no separate children's data set to delete.</p>
+</section>
+
+<section class="card" id="choices">
+  <h2>10. Your choices and rights</h2>
+  <ul>
+    <li><strong>Change photo access:</strong> Settings &gt; Privacy &amp; Security &gt; Photos &gt; BlinkAway Cleaner. You can choose full access, limited access, or none.</li>
+    <li><strong>Remove local data:</strong> uninstall BlinkAway Cleaner. Its Application Support folder is deleted with the app.</li>
+    <li><strong>Restore deleted media:</strong> Photos &gt; Recently Deleted, within 30 days.</li>
+    <li><strong>Reset decisions:</strong> use the app's ignore/restore controls, or uninstall and reinstall.</li>
+  </ul>
+  <p>If you are in the EEA, UK, or another jurisdiction with data protection rights, you may have rights to access, correct, delete, or restrict processing of personal data. Because BlinkAway Cleaner does not collect or hold personal data on a server, we usually have no data to access or delete. You can still contact us with questions at <a href="mailto:Winston34alia@icloud.com">Winston34alia@icloud.com</a>.</p>
+  <p>California residents: we do not sell or share personal information as defined by the CCPA/CPRA.</p>
+</section>
+
+<section class="card" id="security">
+  <h2>11. Security</h2>
+  <p>BlinkAway Cleaner works inside the iOS app sandbox and relies on iOS data protection. Because the app does not transmit your media or analysis results to a server, there is no server-side copy to breach. You should still protect your device with a passcode and keep iOS up to date.</p>
+</section>
+
+<section class="card" id="changes">
+  <h2>12. Changes to this policy</h2>
+  <p>If we change this policy, we will update the date at the top of this page and ship the change with a new app version. Material changes will be described in the app's release notes. Continued use after an update means you accept the updated policy.</p>
+</section>
+
+<section class="card" id="contact">
+  <h2>13. Contact</h2>
+  <p>Questions about this policy or BlinkAway Cleaner's privacy practices:</p>
+  <ul>
+    <li>App: BlinkAway Cleaner</li>
+    <li>Email: <a href="mailto:Winston34alia@icloud.com">Winston34alia@icloud.com</a></li>
+    <li>Full policy URL: <a href="https://blinkaway-cleaner.pages.dev/privacy/">https://blinkaway-cleaner.pages.dev/privacy/</a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2026 BlinkAway Cleaner. All rights reserved. · <a href="terms-of-service.html">Terms of Service</a></p>
+</footer>
+
+</div>
 </body>
 </html>

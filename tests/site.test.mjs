@@ -25,7 +25,8 @@ const allowedRemote = new Set([
   `https://${site.domain}/termsOfService.html`,
   `https://${site.domain}/404.html`,
   site.store,
-  'https://reportaproblem.apple.com',
+  'https://blinkaway-cleaner.pages.dev/privacy/',
+  'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
 ]);
 
 test('pages are BlinkAway Cleaner documents', () => {
@@ -74,19 +75,24 @@ test('homepage is the artwork with the download badge', () => {
 test('privacy policy keeps the supplied page and works without JavaScript', () => {
   const doc = html('privacy/index.html');
   assert.doesNotMatch(doc, /<script\b|<link[^>]*rel="stylesheet"/);
+  assert.equal((doc.match(/<meta name="description"[\s>]/g) ?? []).length, 1);
+  assert.equal((doc.match(/<footer[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<h1[\s>]/g) ?? []).length, 1);
-  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 6);
+  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 14);
   assert.match(doc, /<a href="\/privacy\/" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
-    'BlinkAway Cleaner Privacy Policy',
-    'Last updated: November 10, 2026',
-    '1. We do not collect personal information',
-    '2. Use and sharing of data',
-    '3. Cookies and similar technologies',
-    '4. Data security',
-    '5. Changes to this policy',
-    '6. Contact us',
+    'BlinkAway Cleaner · Privacy Policy',
+    'Your photos stay on your iPhone.',
+    'Last updated: December 11, 2026',
+    'Summary',
+    '1. Who we are',
+    '2. What BlinkAway Cleaner accesses',
+    '3. Face landmarks and closed-eye detection',
+    '4. What is stored on your device',
+    '8. No collection, no tracking, no third-party SDKs',
+    '12. Changes to this policy',
+    '13. Contact',
     site.email,
   ]) {
     assert.ok(text.includes(phrase), `missing privacy text: ${phrase}`);
@@ -94,25 +100,30 @@ test('privacy policy keeps the supplied page and works without JavaScript', () =
   assert.ok(doc.includes(`href="mailto:${site.email}"`));
   assert.ok(doc.includes('href="/termsOfService.html"'));
   assert.ok(doc.includes('href="/"'));
-  assert.doesNotMatch(doc, /href="privacy\.html"|href="privacy-en\.html"|href="termsOfService\.html"/);
+  assert.doesNotMatch(doc, /href="privacy\.html"|href="privacy-en\.html"|href="privacy-policy\.html"|href="termsOfService\.html"|href="terms-of-service\.html"/);
 });
 
 test('terms keep the supplied page and work without JavaScript', () => {
   const doc = html('termsOfService.html');
   assert.doesNotMatch(doc, /<script\b|<link[^>]*rel="stylesheet"/);
+  assert.equal((doc.match(/<meta name="description"[\s>]/g) ?? []).length, 1);
+  assert.equal((doc.match(/<footer[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<h1[\s>]/g) ?? []).length, 1);
-  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 12);
+  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 14);
   assert.match(doc, /<a href="\/termsOfService\.html" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
-    'BlinkAway Cleaner Terms of Service',
-    'Last updated: November 13, 2026',
-    '1. Acceptance of Terms',
-    '2. Description of Service',
-    '3. Subscription & Payment',
-    '4. Pricing Changes',
-    '5. Refund Policy',
-    '12. Contact Us',
+    'BlinkAway Cleaner · Terms of Service',
+    'Simple terms for a private photo tool.',
+    'Last updated: December 11, 2026',
+    'Key points',
+    '1. Acceptance',
+    '2. The service',
+    '5. Photos, deletion, and backups',
+    '6. Closed-eye detection and Live Photo fix',
+    '7. Privacy',
+    '11. Apple terms and third-party beneficiary',
+    '13. Contact',
     site.email,
   ]) {
     assert.ok(text.includes(phrase), `missing terms text: ${phrase}`);
@@ -120,7 +131,7 @@ test('terms keep the supplied page and work without JavaScript', () => {
   assert.ok(doc.includes(`href="mailto:${site.email}"`));
   assert.ok(doc.includes('href="/privacy/"'));
   assert.ok(doc.includes('href="/"'));
-  assert.doesNotMatch(doc, /href="privacy\.html"|href="privacy-en\.html"/);
+  assert.doesNotMatch(doc, /href="privacy\.html"|href="privacy-en\.html"|href="privacy-policy\.html"|href="termsOfService\.html"|href="terms-of-service\.html"/);
 });
 
 test('local links and the artwork resolve inside the build', () => {
