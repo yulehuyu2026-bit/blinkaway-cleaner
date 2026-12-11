@@ -10,7 +10,7 @@ BlinkAway Cleaner 的静态官网。首页是产品宣传图，图上的下载�
 | 隐私政策 | `/privacy/` |
 | 服务条款 | `/termsOfService.html` |
 | 域名 | `example.com`，上线前要换成真实域名 |
-| App Store | `https://apps.apple.com/app/id0000000000`（上线前替换占位 ID） |
+| App Store | `https://apps.apple.com/app/id6845972467` |
 
 宣传图标题是 Smart Cleanup: Free Up Space in Minutes。站点名称、页脚和法律页面使用 BlinkAway Cleaner。
 
@@ -29,8 +29,6 @@ pnpm preview
 ## 上线前
 
 `src/site.js` 里的 `domain` 还是 `example.com`。换成正式域名后，构建会把它写进 canonical。
-
-`store` 目前是占位地址 `https://apps.apple.com/app/id0000000000`。上线前在 `src/site.js` 替换为真实的 App Store ID。
 
 有了正式域名之后，再在 `public/_redirects` 里补上 `www` 到根域名的跳转。
 

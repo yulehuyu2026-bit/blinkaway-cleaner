@@ -4,7 +4,7 @@ export const site = {
   id: 'blinkaway-cleaner',
   name: 'BlinkAway Cleaner',
   domain: 'example.com',
-  store: 'https://apps.apple.com/app/id0000000000',
+  store: 'https://apps.apple.com/app/id6845972467',
   holder: 'BlinkAway Cleaner',
   email: 'Winston34alia@icloud.com',
   image: '/images/blinkaway-cleaner.webp',

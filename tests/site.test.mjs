@@ -30,7 +30,7 @@ const allowedRemote = new Set([
 ]);
 
 test('pages are BlinkAway Cleaner documents', () => {
-  assert.equal(site.store, 'https://apps.apple.com/app/id0000000000');
+  assert.equal(site.store, 'https://apps.apple.com/app/id6845972467');
   for (const file of pages) {
     const doc = html(file);
     assert.ok(doc, `missing ${file}`);
