@@ -6,6 +6,6 @@ export async function renderTerms(site) {
   return dressLegal(source, {
     site,
     page: 'terms',
-    description: 'Terms of Service for Tydi, an on-device duplicate and similar photo and video cleanup app. Last updated November 13, 2026.',
+    description: 'Terms of Service for BlinkAway Cleaner, an on-device duplicate and similar photo and video cleanup app. Last updated November 13, 2026.',
   });
 }

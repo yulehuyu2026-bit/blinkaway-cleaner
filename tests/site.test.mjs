@@ -28,18 +28,18 @@ const allowedRemote = new Set([
   'https://reportaproblem.apple.com',
 ]);
 
-test('pages are Tydi documents', () => {
+test('pages are BlinkAway Cleaner documents', () => {
   assert.equal(site.store, 'https://apps.apple.com/app/id0000000000');
   for (const file of pages) {
     const doc = html(file);
     assert.ok(doc, `missing ${file}`);
     assert.match(doc, /<html lang="en"/);
-    assert.ok(doc.includes('data-site="tydi"'));
+    assert.ok(doc.includes('data-site="blinkaway-cleaner"'));
     assert.ok(doc.includes(site.name));
     assert.match(doc, /<main[\s>]/);
     assert.match(doc, /<h1[\s>]/);
-    assert.doesNotMatch(doc, /Dupefix|App name|Via Scope|Sayvia|RoamScope|Tossly|Voxio|19353540212@163\.com|6831053000/);
-    assert.match(doc, /(?:©|&copy;)2026 Tydi/);
+    assert.doesNotMatch(doc, /Tydi|Dupefix|App name|Via Scope|Sayvia|RoamScope|Tossly|Voxio|19151010382@163\.com|19353540212@163\.com|6831053000/i);
+    assert.match(doc, /(?:©|&copy;)2026 BlinkAway Cleaner/);
     assert.ok(doc.includes(`href="mailto:${site.email}"`));
   }
   assert.ok(html('index.html').includes(`href="https://${site.domain}/"`));
@@ -64,7 +64,7 @@ test('homepage is the artwork with the download badge', () => {
   assert.doesNotMatch(doc, /id="store-note"/);
   assert.match(doc, /href="\/privacy\/"/);
   assert.match(doc, /href="\/termsOfService\.html"/);
-  assert.ok(existsSync(resolve(root, 'images/tydi.webp')));
+  assert.ok(existsSync(resolve(root, 'images/blinkaway-cleaner.webp')));
   for (const badge of site.badges) {
     assert.ok(badge.x >= 0 && badge.x + badge.width <= site.width);
     assert.ok(badge.y >= badge.height / 2 && badge.y + badge.height / 2 <= site.height);
@@ -79,7 +79,7 @@ test('privacy policy keeps the supplied page and works without JavaScript', () =
   assert.match(doc, /<a href="\/privacy\/" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
-    'Tydi Privacy Policy',
+    'BlinkAway Cleaner Privacy Policy',
     'Last updated: November 10, 2026',
     '1. We do not collect personal information',
     '2. Use and sharing of data',
@@ -105,7 +105,7 @@ test('terms keep the supplied page and work without JavaScript', () => {
   assert.match(doc, /<a href="\/termsOfService\.html" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
-    'Tydi Terms of Service',
+    'BlinkAway Cleaner Terms of Service',
     'Last updated: November 13, 2026',
     '1. Acceptance of Terms',
     '2. Description of Service',

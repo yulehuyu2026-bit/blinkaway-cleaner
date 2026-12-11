@@ -5,7 +5,7 @@ const escape = (text) => text
   .replaceAll('"', '&quot;');
 
 const mustReplace = (html, from, to, label) => {
-  if (!html.includes(from)) throw new Error(`Tydi legal HTML is missing ${label}`);
+  if (!html.includes(from)) throw new Error(`BlinkAway Cleaner legal HTML is missing ${label}`);
   return html.replace(from, to);
 };
 
@@ -83,10 +83,10 @@ export function dressLegal(source, { site, page, description }) {
   html = html.replaceAll('href="privacy-en.html"', 'href="/privacy/"');
   html = html.replaceAll('href="termsOfService.html"', 'href="/termsOfService.html"');
   if (html.includes('href="privacy.html"') || html.includes('href="privacy-en.html"') || html.includes('href="termsOfService.html"')) {
-    throw new Error('Tydi legal HTML still has a relative document link');
+    throw new Error('BlinkAway Cleaner legal HTML still has a relative document link');
   }
   if (!html.includes(`href="mailto:${site.email}"`)) {
-    throw new Error('Tydi legal HTML is missing the contact email');
+    throw new Error('BlinkAway Cleaner legal HTML is missing the contact email');
   }
   return html;
 }

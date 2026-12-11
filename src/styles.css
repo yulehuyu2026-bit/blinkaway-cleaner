@@ -1,6 +1,6 @@
 :root {
   color: #141221;
-  background: #e9e5fc;
+  background: #ede8fc;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -52,14 +52,14 @@ p { line-height: 1.7; }
 .skip-link:focus { transform: translateY(0); }
 
 body:has(.image-page) {
-  background: #e9e5fc;
+  background: #ede8fc;
 }
 
 .image-page {
   position: relative;
   width: min(1440px, 100%);
   margin-inline: auto;
-  background: #e9e5fc;
+  background: #ede8fc;
 }
 
 .image-page img {

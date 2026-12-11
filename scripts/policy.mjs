@@ -6,6 +6,6 @@ export async function renderPolicy(site) {
   return dressLegal(source, {
     site,
     page: 'privacy',
-    description: 'Privacy Policy for Tydi, an on-device photo and video cleanup app. Last updated November 10, 2026.',
+    description: 'Privacy Policy for BlinkAway Cleaner, an on-device photo and video cleanup app. Last updated November 10, 2026.',
   });
 }
