@@ -12,7 +12,7 @@ BlinkAway Cleaner 的静态官网。首页是产品宣传图，图上的下载�
 | 域名 | `example.com`，上线前要换成真实域名 |
 | App Store | `https://apps.apple.com/app/id6845972467` |
 
-宣传图标题是 Smart Cleanup: Free Up Space in Minutes。站点名称、页脚和法律页面使用 BlinkAway Cleaner。
+宣传图标题是 THE DEEPER CLEAN（副标题 Duplicates cleared, blinks fixed, stills sorted.）。站点名称、页脚和法律页面使用 BlinkAway Cleaner。
 
 ## 本地
 
@@ -36,7 +36,7 @@ pnpm preview
 
 - `public/images/blinkaway-cleaner.webp`：页面使用的图。
 - `src/assets/originals/blinkaway-cleaner.png`：页面使用的原始宣传图。
-- 徽章坐标按 1920×2555 的原图测量。`x` 是左边缘，`y` 是垂直中心。
+- 徽章坐标按 5760×7500 的原图测量。`x` 是左边缘，`y` 是垂直中心。
 - `privacy-en.html`：隐私政策原文。构建时渲染为 `/privacy/`。
 - `termsOfService.html`：服务条款原文。构建时渲染为 `/termsOfService.html`。
 

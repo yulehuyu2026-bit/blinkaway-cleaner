@@ -52,7 +52,7 @@ test('homepage is the artwork with the download badge', () => {
   const doc = html('index.html').replace(/<script[\s\S]*?<\/script>/g, '');
   assert.equal((doc.match(/<img\b/g) ?? []).length, 1);
   assert.match(doc, new RegExp(`src="${site.image}"`));
-  assert.match(doc, /alt="[^"]*Smart Cleanup[^"]*"/);
+  assert.match(doc, /alt="[^"]*THE DEEPER CLEAN[^"]*"/);
   assert.match(doc, new RegExp(`width="${site.width}"`));
   assert.match(doc, new RegExp(`height="${site.height}"`));
   const badges = [...doc.matchAll(/<a\b[^>]*class="store-hotspot"[^>]*>/g)];

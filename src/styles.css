@@ -1,6 +1,6 @@
 :root {
-  color: #141221;
-  background: #ede8fc;
+  color: #142f54;
+  background: #eff6fe;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -12,9 +12,9 @@
 
 body { margin: 0; }
 
-a { color: #3730a3; text-underline-offset: 4px; }
+a { color: #1b65c4; text-underline-offset: 4px; }
 
-a:focus-visible { outline: 3px solid #3730a3; outline-offset: 4px; }
+a:focus-visible { outline: 3px solid #1b65c4; outline-offset: 4px; }
 
 h1, h2, p { margin: 0; }
 
@@ -43,8 +43,8 @@ p { line-height: 1.7; }
   top: 10px;
   left: 16px;
   padding: 12px 20px;
-  background: #141221;
-  color: #f6f4ff;
+  background: #142f54;
+  color: #eff6fe;
   text-decoration: none;
   transform: translateY(-160%);
 }
@@ -52,14 +52,14 @@ p { line-height: 1.7; }
 .skip-link:focus { transform: translateY(0); }
 
 body:has(.image-page) {
-  background: #ede8fc;
+  background: #eff6fe;
 }
 
 .image-page {
   position: relative;
   width: min(1440px, 100%);
   margin-inline: auto;
-  background: #ede8fc;
+  background: #eff6fe;
 }
 
 .image-page img {
@@ -78,7 +78,7 @@ body:has(.image-page) {
 }
 
 .store-hotspot:focus-visible {
-  outline: 3px solid #3730a3;
+  outline: 3px solid #1b65c4;
   outline-offset: 4px;
 }
 
@@ -90,7 +90,7 @@ body:has(.image-page) {
   flex-wrap: wrap;
   width: min(1440px, 100%);
   padding: 22px 20px 32px;
-  color: #3a3652;
+  color: #354c6b;
   font-size: 14px;
 }
 
@@ -98,13 +98,13 @@ body:has(.image-page) {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: #3730a3;
+  color: #1b65c4;
 }
 
 .site-footer p {
   flex-basis: 100%;
   margin: 0;
-  color: #544e70;
+  color: #526885;
   font-size: 13px;
 }
 
@@ -115,7 +115,7 @@ body:has(.image-page) {
   align-items: center;
   gap: 12px 20px;
   min-height: 88px;
-  border-bottom: 1px solid rgba(20, 18, 33, 0.12);
+  border-bottom: 1px solid rgba(20, 47, 84, 0.12);
 }
 
 .site-header nav {
@@ -126,7 +126,7 @@ body:has(.image-page) {
 
 .site-header a {
   padding-block: 12px;
-  color: #141221;
+  color: #142f54;
 }
 
 .brand {
@@ -139,7 +139,7 @@ body:has(.image-page) {
   font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #544e70;
+  color: #526885;
 }
 
 .not-found { padding-block: 96px 140px; }
@@ -154,7 +154,7 @@ body:has(.image-page) {
   display: inline-block;
   margin-top: 28px;
   padding-block: 12px;
-  color: #3730a3;
+  color: #1b65c4;
 }
 
 @media (max-width: 720px) {
