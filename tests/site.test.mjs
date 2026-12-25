@@ -149,5 +149,5 @@ test('local links and the artwork resolve inside the build', () => {
 });
 
 test('app-ads.txt is copied to the site root', () => {
-  assert.equal(html('app-ads.txt').trim(), 'google.com, pub-3732083383540970, DIRECT, f08c47fec0942fa0');
+  assert.equal(html('app-ads.txt').trim(), 'google.com, pub-2922111521318489, DIRECT, f08c47fec0942fa0');
 });
