@@ -6,6 +6,6 @@ export async function renderPolicy(site) {
   return dressLegal(source, {
     site,
     page: 'privacy',
-    description: 'BlinkAway Cleaner privacy policy: all photo and video analysis happens on your iPhone. No account, no server, no tracking.',
+    description: 'BlinkAway Cleaner privacy policy: photo and video analysis happens on your iPhone. The app is free and supported by ads (Google Mobile Ads, Firebase Analytics, Meta SDK). Your photos are never uploaded.',
   });
 }

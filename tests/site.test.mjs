@@ -27,6 +27,8 @@ const allowedRemote = new Set([
   site.store,
   'https://blinkaway-cleaner.pages.dev/privacy/',
   'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
+  'https://policies.google.com/privacy',
+  'https://www.facebook.com/privacy/policy/',
 ]);
 
 test('pages are BlinkAway Cleaner documents', () => {
@@ -78,21 +80,22 @@ test('privacy policy keeps the supplied page and works without JavaScript', () =
   assert.equal((doc.match(/<meta name="description"[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<footer[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<h1[\s>]/g) ?? []).length, 1);
-  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 14);
+  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 15);
   assert.match(doc, /<a href="\/privacy\/" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
     'BlinkAway Cleaner · Privacy Policy',
-    'Your photos stay on your iPhone.',
-    'Last updated: December 11, 2026',
+    'Your photos are analyzed on your iPhone.',
+    'Last updated: December 25, 2026',
     'Summary',
     '1. Who we are',
     '2. What BlinkAway Cleaner accesses',
-    '3. Face landmarks and closed-eye detection',
+    '3. Face landmarks, closed-eye detection and eye close-ups',
     '4. What is stored on your device',
-    '8. No collection, no tracking, no third-party SDKs',
-    '12. Changes to this policy',
-    '13. Contact',
+    '7. Ads, analytics and third-party SDKs',
+    '8. App Tracking Transparency and ad choices',
+    '13. Changes to this policy',
+    '14. Contact',
     site.email,
   ]) {
     assert.ok(text.includes(phrase), `missing privacy text: ${phrase}`);
@@ -109,21 +112,22 @@ test('terms keep the supplied page and work without JavaScript', () => {
   assert.equal((doc.match(/<meta name="description"[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<footer[\s>]/g) ?? []).length, 1);
   assert.equal((doc.match(/<h1[\s>]/g) ?? []).length, 1);
-  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 14);
+  assert.equal((doc.match(/<h2[\s>]/g) ?? []).length, 15);
   assert.match(doc, /<a href="\/termsOfService\.html" aria-current="page">/);
   const text = visible(doc);
   for (const phrase of [
     'BlinkAway Cleaner · Terms of Service',
-    'Simple terms for a private photo tool.',
-    'Last updated: December 11, 2026',
+    'Simple terms for a free, ad-supported photo tool.',
+    'Last updated: December 25, 2026',
     'Key points',
     '1. Acceptance',
     '2. The service',
     '5. Photos, deletion, and backups',
-    '6. Closed-eye detection and Live Photo fix',
-    '7. Privacy',
-    '11. Apple terms and third-party beneficiary',
-    '13. Contact',
+    '6. Closed-eye detection, eye close-up and Live Photo fix',
+    '7. Ads and third-party services',
+    '8. Privacy',
+    '12. Apple terms and third-party beneficiary',
+    '14. Contact',
     site.email,
   ]) {
     assert.ok(text.includes(phrase), `missing terms text: ${phrase}`);

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BlinkAway Cleaner Terms of Service</title>
-<meta name="description" content="Terms of Service for BlinkAway Cleaner, an on-device photo and video organizer for iPhone.">
+<meta name="description" content="Terms of Service for BlinkAway Cleaner, a free, ad-supported, on-device photo and video organizer for iPhone.">
 <style>
   :root {
     --bg: #f6f7fb;
@@ -85,11 +85,11 @@
 
 <header class="hero">
   <div class="kicker">BlinkAway Cleaner · Terms of Service</div>
-  <h1>Simple terms for a private photo tool.</h1>
-  <p>BlinkAway Cleaner is a free, on-device photo and video organizer. These terms explain the license, your responsibilities, and the limits of what the app can promise.</p>
+  <h1>Simple terms for a free, ad-supported photo tool.</h1>
+  <p>BlinkAway Cleaner is a free, on-device photo and video organizer supported by advertising. These terms explain the license, your responsibilities, ads and third-party services, and the limits of what the app can promise.</p>
 </header>
 
-<p class="meta">Last updated: December 11, 2026 · Version 1.0 · Applies to BlinkAway Cleaner for iPhone (iOS 17.6 or later)</p>
+<p class="meta">Last updated: December 25, 2026 · Version 1.0.0 · Applies to BlinkAway Cleaner for iPhone (iOS 17.6 or later)</p>
 
 <nav class="toc" aria-label="Contents">
   <strong>Contents</strong>
@@ -99,7 +99,8 @@
     <li><a href="#license">License and restrictions</a></li>
     <li><a href="#responsibilities">Your responsibilities</a></li>
     <li><a href="#deletion">Photos, deletion, and backups</a></li>
-    <li><a href="#closed-eyes">Closed-eye detection and Live Photo fix</a></li>
+    <li><a href="#closed-eyes">Closed-eye detection, eye close-up and Live Photo fix</a></li>
+    <li><a href="#ads">Ads and third-party services</a></li>
     <li><a href="#privacy">Privacy</a></li>
     <li><a href="#warranty">No warranty</a></li>
     <li><a href="#liability">Limitation of liability</a></li>
@@ -113,7 +114,8 @@
 <section class="card summary" id="summary">
   <h2>Key points</h2>
   <ul>
-    <li>BlinkAway Cleaner is free, has no account, and runs on your iPhone.</li>
+    <li>BlinkAway Cleaner is free, has no account, and analyzes your library on your iPhone.</li>
+    <li>The app is supported by ads and uses third-party services (Google Mobile Ads, Firebase Analytics, Meta/Facebook SDK). You can control tracking permission through Apple's App Tracking Transparency prompt and iOS Settings.</li>
     <li>You keep ownership of your photos and videos.</li>
     <li>You decide what to delete; BlinkAway Cleaner uses the iOS system deletion flow and Recently Deleted.</li>
     <li>Detection and grouping can be wrong; review before deleting.</li>
@@ -128,8 +130,16 @@
 
 <section class="card" id="service">
   <h2>2. The service</h2>
-  <p>BlinkAway Cleaner is an iPhone utility that scans your photo library on device and groups related photos and videos, including exact and similar items, long-video clips, video-frame stills, closed-eye photos, and screenshots. It shows evidence and a suggested keeper, and lets you confirm cleanup. The app is free of charge and does not include in-app purchases, subscriptions, advertising, or a user account.</p>
-  <p>We may update, change, or discontinue features in future versions. We do not guarantee that any particular feature will remain available forever.</p>
+  <p>BlinkAway Cleaner is a free, ad-supported iPhone utility that scans your photo library on device and groups related photos and videos. It detects:</p>
+  <ul>
+    <li>exact photo and video copies and similar photos or similar videos;</li>
+    <li>“Long Video &amp; Clips” — a short clip contained in a longer video;</li>
+    <li>“Video Frames &amp; Covers” — stills captured from a video or the still frame of a Live Photo;</li>
+    <li>closed-eye photos (using Apple's Vision framework on device);</li>
+    <li>screenshots (using the system screenshot subtype).</li>
+  </ul>
+  <p>For each group the app shows similarity evidence, a six-dimension quality score and a suggested keeper, and lets you review and confirm cleanup in a cleanup details page. It also includes an ignored-relationships list, cleanup history, a “Keep recent photos” window (Off / 3 / 7 / 14 / 30 days), first-launch language selection (12 languages) and onboarding, and a settings page with privacy policy, share, rate and about pages.</p>
+  <p>The app does not include paid subscriptions or in-app purchases; it is supported by advertising and third-party services as described in section 7. We may update, change, or discontinue features in future versions. We do not guarantee that any particular feature or ad format will remain available forever.</p>
 </section>
 
 <section class="card" id="license">
@@ -149,7 +159,7 @@
 <section class="card" id="responsibilities">
   <h2>4. Your responsibilities</h2>
   <ul>
-    <li><strong>Review before deleting.</strong> Grouping and quality scores are suggestions, not guarantees. You are responsible for confirming what to keep or remove.</li>
+    <li><strong>Review before deleting.</strong> Grouping, similarity scores and quality scores are suggestions, not guarantees. You are responsible for confirming what to keep or remove.</li>
     <li><strong>Keep backups.</strong> BlinkAway Cleaner is not a backup service. Keep your own backups of important photos and videos (for example, iCloud Photos, a computer, or another drive).</li>
     <li><strong>Protect your device.</strong> Use a passcode and keep iOS updated. Anyone with access to your unlocked device can use the app and its photo access.</li>
     <li><strong>Respect others.</strong> Only scan media you have the right to access, and do not use the app to harass, identify, or harm others.</li>
@@ -158,55 +168,66 @@
 
 <section class="card" id="deletion">
   <h2>5. Photos, deletion, and backups</h2>
-  <p>BlinkAway Cleaner does not delete automatically. Every cleanup requires your confirmation and then the iOS system confirmation. Removed items move to <strong>Photos &gt; Recently Deleted</strong> and remain recoverable for 30 days. BlinkAway Cleaner cannot bypass this safety net and cannot permanently erase items from Recently Deleted. One-tap Clean on Overview removes only relationship-group duplicates; it does not delete items listed under Closed Eyes or Screenshots — those are managed only from their own cards.</p>
+  <p>BlinkAway Cleaner does not delete automatically. Every cleanup requires your confirmation and then the iOS system confirmation. Removed items move to <strong>Photos &gt; Recently Deleted</strong> and remain recoverable for 30 days. BlinkAway Cleaner cannot bypass this safety net and cannot permanently erase items from Recently Deleted.</p>
+  <p>On the cleanup details page you can review the suggested keeper, tap a photo to mark or unmark what to remove, open the “Why this one is suggested” and “Why these belong together” pages, or ignore the relationship. Cleaning requires an in-app confirmation and then the system confirmation. One-tap Clean on Overview removes only relationship-group duplicates and skips items listed under Closed Eyes or Screenshots — those are managed only from their own cards and detail pages.</p>
+  <p>Groups marked “Your Call” and protected items are skipped by default. Protection includes favorites, album items, Live Photos, edited masters, the highest-resolution original/keeper in a group, and photos taken within the “Keep recent photos” window — 7 days by default, adjustable to Off / 3 / 7 / 14 / 30 days in Settings. Ignoring a relationship hides it from future scans and deletes nothing.</p>
   <p>If you empty Recently Deleted, the items may be permanently removed by iOS. BlinkAway Cleaner is not responsible for data loss caused by your deletion decisions, by emptying Recently Deleted, by device failure, by iOS behavior, or by choosing not to keep backups.</p>
   <p>When you save an open-eye still from a Live Photo, BlinkAway Cleaner adds a new photo to your library. The original Live Photo is not modified. You are responsible for managing both items afterward.</p>
 </section>
 
 <section class="card" id="closed-eyes">
-  <h2>6. Closed-eye detection and Live Photo fix</h2>
+  <h2>6. Closed-eye detection, eye close-up and Live Photo fix</h2>
   <p>Closed-eye detection uses Apple's Vision framework on device. It is a heuristic, not a medical or diagnostic tool, and it can produce false positives or false negatives (for example, with side profiles, sunglasses, low light, or one eye closed). You must review the result before deleting or saving anything.</p>
+  <p>The closed-eye detail page shows a close-up strip cropped on the fly around the detected closed eyes; it only shows a closed-eye face and is not displayed when no closed-eye face is found. The close-up is generated from your photo for display and is not saved or uploaded separately.</p>
   <p>The Live Photo “Fix from Live Motion” feature searches the paired motion clip for a frame where the detected face has open eyes and saves it as a new still. The option is shown only when such a frame is actually found; the app checks the clip when you open the photo. The result depends on the quality and content of the motion clip; the app does not guarantee that a suitable frame exists or that the saved frame will be free of blur, motion artifacts, or other issues.</p>
 </section>
 
+<section class="card" id="ads">
+  <h2>7. Ads and third-party services</h2>
+  <p>BlinkAway Cleaner is free to use and is supported by advertising. By using the app you agree that the app may display ads, including app-open ads (when the app launches or returns to the foreground), interstitial ads (when you navigate between screens) and native ads embedded in some screens.</p>
+  <p>Ads are provided through Google Mobile Ads (AdMob). The app also uses Firebase Analytics (Google) for usage and ad events, and the Meta/Facebook SDK for app-activation events and measurement. These third-party services may collect and process device information, ad-interaction data and — only if you allow tracking through Apple's App Tracking Transparency prompt — your advertising identifier (IDFA). You can change tracking permission at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. Declining tracking does not prevent you from using the app; ads are simply less personalized.</p>
+  <p>We do not control and are not responsible for third-party ads, the content of advertised products or services, or the websites and apps those ads link to. Your interactions with advertisers are solely between you and them. The third-party providers process data under their own privacy policies, as described in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+  <p>We may change ad networks, formats, or placement, or add or remove advertising partners in future versions. The app does not sell your photos, videos or analysis results.</p>
+</section>
+
 <section class="card" id="privacy">
-  <h2>7. Privacy</h2>
-  <p>Our <a href="privacy-policy.html">Privacy Policy</a> explains what the app accesses, what it stores on device, and why we say it does not collect data. The Privacy Policy is part of these Terms. In short: analysis is on device, there is no account or server, and we do not collect or track your data. The public privacy policy is also available at <a href="https://blinkaway-cleaner.pages.dev/privacy/">https://blinkaway-cleaner.pages.dev/privacy/</a>.</p>
+  <h2>8. Privacy</h2>
+  <p>Our <a href="privacy-policy.html">Privacy Policy</a> explains what the app accesses, what it stores on device, and how advertising and analytics partners process limited data. The Privacy Policy is part of these Terms. In short: photo and video analysis is on device, there is no account or media server, and the app is supported by ads and analytics as described in the Privacy Policy. The public privacy policy is also available at <a href="https://blinkaway-cleaner.pages.dev/privacy/">https://blinkaway-cleaner.pages.dev/privacy/</a>.</p>
 </section>
 
 <section class="card" id="warranty">
-  <h2>8. No warranty</h2>
+  <h2>9. No warranty</h2>
   <p>To the maximum extent permitted by law, BlinkAway Cleaner is provided <strong>“as is”</strong> and <strong>“as available”</strong>, without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, non-infringement, accuracy, or uninterrupted operation.</p>
-  <p>We do not warrant that the app will find every duplicate or similar item, that every group will be correct, that closed-eye detection will be accurate, that a Live Photo will contain a usable open-eye frame, or that the app will be free of errors or crashes. Some jurisdictions do not allow the exclusion of certain warranties, so some of the above may not apply to you.</p>
+  <p>We do not warrant that the app will find every duplicate or similar item, that every group will be correct, that closed-eye detection will be accurate, that a Live Photo will contain a usable open-eye frame, that ads or third-party services will be available or error-free, or that the app will be free of errors or crashes. Some jurisdictions do not allow the exclusion of certain warranties, so some of the above may not apply to you.</p>
 </section>
 
 <section class="card" id="liability">
-  <h2>9. Limitation of liability</h2>
+  <h2>10. Limitation of liability</h2>
   <p>To the maximum extent permitted by law, we will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of photos, videos, data, profits, or goodwill, arising out of or related to your use of or inability to use BlinkAway Cleaner, even if we have been advised of the possibility of such damages.</p>
   <p>To the maximum extent permitted by law, our total aggregate liability for all claims relating to the app will not exceed the amount you paid for the app (which is zero for the free version). Some jurisdictions do not allow certain limitations, so some of the above may not apply to you.</p>
 </section>
 
 <section class="card" id="changes">
-  <h2>10. Changes and termination</h2>
+  <h2>11. Changes and termination</h2>
   <p>We may update these Terms from time to time. The updated version will be posted on this page with a new date and will apply when you use a new version of the app. If you do not agree to the updated Terms, stop using the app.</p>
   <p>You may stop using BlinkAway Cleaner at any time by deleting it from your device. We may suspend or discontinue the app or any feature at any time. Sections that by their nature should survive termination (including ownership, disclaimers, limitation of liability, and governing law) will survive.</p>
 </section>
 
 <section class="card" id="apple">
-  <h2>11. Apple terms and third-party beneficiary</h2>
+  <h2>12. Apple terms and third-party beneficiary</h2>
   <p>If you download BlinkAway Cleaner from the Apple App Store, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Standard End User License Agreement</a> also applies. If these Terms conflict with Apple's Standard EULA, Apple's Standard EULA controls to the extent of the conflict.</p>
   <p>You acknowledge that these Terms are between you and us, not with Apple. Apple is not responsible for the app or its content, maintenance, support, or any claims relating to it. Apple is a third-party beneficiary of these Terms and may enforce them against you. Apple has no obligation to provide maintenance or support for the app.</p>
   <p>To the extent permitted by law, you waive any right to seek damages from Apple arising from the app. Any claim relating to the app should be directed to us, not Apple.</p>
 </section>
 
 <section class="card" id="law">
-  <h2>12. Governing law</h2>
+  <h2>13. Governing law</h2>
   <p>These Terms are governed by the laws of the People's Republic of China, excluding its conflict-of-law rules. If a dispute arises, the parties will first try to resolve it informally. If informal resolution fails, the dispute will be submitted to the competent court where the publisher of BlinkAway Cleaner is domiciled, unless mandatory consumer protection law in your country provides otherwise.</p>
   <p>Nothing in these Terms limits any rights you have under mandatory consumer law in your country of residence.</p>
 </section>
 
 <section class="card" id="contact">
-  <h2>13. Contact</h2>
+  <h2>14. Contact</h2>
   <ul>
     <li>App: BlinkAway Cleaner</li>
     <li>Email: <a href="mailto:Winston34alia@icloud.com">Winston34alia@icloud.com</a></li>

@@ -6,6 +6,6 @@ export async function renderTerms(site) {
   return dressLegal(source, {
     site,
     page: 'terms',
-    description: 'Terms of Service for BlinkAway Cleaner, an on-device photo and video organizer for iPhone.',
+    description: 'Terms of Service for BlinkAway Cleaner, a free, ad-supported, on-device photo and video organizer for iPhone.',
   });
 }
